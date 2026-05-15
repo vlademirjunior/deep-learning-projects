@@ -1,0 +1,14 @@
+[project]
+name = "deep-learning-projects"
+version = "0.1.0"
+description = "Deep learning projects and experiments."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pydot>=4.0.1",
+    "seaborn>=0.13.2",
+    "tensorflow>=2.21.0",
+]
